@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zylura Artwork</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            scroll-behavior: smooth;
+            background-color: #000000;
+        }
+
+        * {
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        .art-grid img {
+            transition: all 0.4s ease;
+        }
+
+        .art-grid img:hover {
+            transform: scale(1.05);
+        }
+
+        .review-card {
+            min-height: 190px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            transition: all 0.4s ease;
+        }
+
+        .review-card:hover {
+            transform: scale(1.05);
+        }
+
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+            cursor: pointer;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: -6px;
+            width: 0;
+            height: 2px;
+            background: #6b7280;
+            transform: translateX(-50%);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #3b82f6;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .hero-button {
+            transition: all 0.3s ease;
+        }
+        
+        .hero-button:hover {
+            background-color: #2563eb;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .blue-stars {
+            color: #60a5fa;
+        }
+    </style>
+</head>
+<body class="bg-black text-white" oncontextmenu="return false;">
+
+    <nav class="bg-black border-b border-gray-700 sticky top-0 z-50 py-4">
+        <div class="w-full px-10 flex justify-between items-center">
+            <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" 
+                    class="text-3xl font-bold hover:text-blue-400 transition">
+                Zylura Artwork
+            </button>
+            
+            <div class="flex space-x-10 text-lg">
+                <a onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="nav-link">Home</a>
+                <a onclick="document.getElementById('showcase').scrollIntoView({behavior: 'smooth'})" class="nav-link">Showcase</a>
+                <a onclick="document.getElementById('testimonials').scrollIntoView({behavior: 'smooth'})" class="nav-link">Reviews</a>
+                <a href="https://discord.gg/gdF2UEFErd" target="_blank" class="nav-link">Commission Request</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="h-screen flex items-center bg-black">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <h2 class="text-6xl md:text-7xl font-bold mb-6">Zylura Artwork</h2>
+            <p class="text-2xl md:text-3xl text-blue-200 mb-10">Minecraft Branding Commissions</p>
+            <button onclick="document.getElementById('showcase').scrollIntoView({behavior:'smooth'})"
+                    class="hero-button bg-white text-black px-10 py-4 rounded-full text-xl font-bold">
+                Explore My Work
+            </button>
+        </div>
+    </section>
+
+    <section id="showcase" class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-12">Featured Commissions</h2>
+            <div class="art-grid grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <img src="https://i.imgur.com/TNtMs3b.png" 
+                     alt="Artwork" class="rounded-2xl w-full aspect-square object-cover">
+                <img src="https://i.imgur.com/UzpiYYV.png" 
+                     alt="Artwork" class="rounded-2xl w-full aspect-square object-cover">
+                <img src="https://i.imgur.com/wkFL1Cv.png" 
+                     alt="Artwork" class="rounded-2xl w-full aspect-square object-cover">
+                <img src="https://i.imgur.com/mANQEX3.png" 
+                     alt="Artwork" class="rounded-2xl w-full aspect-square object-cover">
+                <img src="https://i.imgur.com/YUJVGyr.png" 
+                     alt="Artwork" class="rounded-2xl w-full aspect-square object-cover">
+                <img src="https://i.imgur.com/bsI8Nl0.png" 
+                     alt="Artwork" class="rounded-2xl w-full aspect-square object-cover">
+                <img src="https://i.imgur.com/ITjryAe.png" 
+                     alt="Artwork" class="rounded-2xl w-full aspect-square object-cover">
+                <img src="https://i.imgur.com/Km8hB9n.png" 
+                     alt="Artwork" class="rounded-2xl w-full aspect-square object-cover">
+                <img src="https://i.imgur.com/HizJ202.png" 
+                     alt="Artwork" class="rounded-2xl w-full aspect-square object-cover">
+                <img src="https://i.imgur.com/8IBcsjQ.png" 
+                     alt="Artwork" class="rounded-2xl w-full aspect-square object-cover">
+                <img src="https://i.imgur.com/z3NpbVA.png" 
+                     alt="Artwork" class="rounded-2xl w-full aspect-square object-cover">
+                <img src="https://i.imgur.com/kGkaSGv.png" 
+                     alt="Artwork" class="rounded-2xl w-full aspect-square object-cover">
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-20 bg-black">
+        <div class="max-w-[1600px] mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">Client Testimonials</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-zinc-900 p-10 rounded-3xl review-card">
+                    <div class="flex items-center justify-between mb-5 w-full">
+                        <p class="font-semibold text-lg">markolz13</p>
+                        <div class="blue-stars text-2xl">★★★★★</div>
+                    </div>
+                    <p class="italic">"I really appreciate the logo that zylura created for my minecraft server!"</p>
+                </div>
+
+                <div class="bg-zinc-900 p-10 rounded-3xl review-card">
+                    <div class="flex items-center justify-between mb-5 w-full">
+                        <p class="font-semibold text-lg">slyvaaa08</p>
+                        <div class="blue-stars text-2xl">★★★★★</div>
+                    </div>
+                    <p class="italic">"Good quality work for something that was made for free :)"</p>
+                </div>
+
+                <div class="bg-zinc-900 p-10 rounded-3xl review-card">
+                    <div class="flex items-center justify-between mb-5 w-full">
+                        <p class="font-semibold text-lg">archyie47</p>
+                        <div class="blue-stars text-2xl">★★★★★</div>
+                    </div>
+                    <p class="italic">"Good services from zylura, like the other guy said, can't complain about something that was made for free!"</p>
+                </div>
+
+                <div class="bg-zinc-900 p-10 rounded-3xl review-card">
+                    <div class="flex items-center justify-between mb-5 w-full">
+                        <p class="font-semibold text-lg">therealkaelen</p>
+                        <div class="blue-stars text-2xl">★★★★★</div>
+                    </div>
+                    <p class="italic">"I would definitely hire zylura for more server branding if ever needed."</p>
+                </div>
+
+                <div class="bg-zinc-900 p-10 rounded-3xl review-card">
+                    <div class="flex items-center justify-between mb-5 w-full">
+                        <p class="font-semibold text-lg">ryalzdev</p>
+                        <div class="blue-stars text-2xl">★★★★★</div>
+                    </div>
+                    <p class="italic">"Needed a quick server logo and I found Zylura's services, thank you for this."</p>
+                </div>
+
+                <div class="bg-zinc-900 p-10 rounded-3xl review-card">
+                    <div class="flex items-center justify-between mb-5 w-full">
+                        <p class="font-semibold text-lg">iamswiftyz</p>
+                        <div class="blue-stars text-2xl">★★★★☆</div>
+                    </div>
+                    <p class="italic">"I would rate the branding a solid 8/10, could be a little bit better but thanks."</p>
+                </div>
+
+                <div class="bg-zinc-900 p-10 rounded-3xl review-card">
+                    <div class="flex items-center justify-between mb-5 w-full">
+                        <p class="font-semibold text-lg">pixrxe</p>
+                        <div class="blue-stars text-2xl">★★★★★</div>
+                    </div>
+                    <p class="italic">"Won a giveaway for a free logo and free banner, I'll definitely say I am glad that I won!"</p>
+                </div>
+
+                <div class="bg-zinc-900 p-10 rounded-3xl review-card">
+                    <div class="flex items-center justify-between mb-5 w-full">
+                        <p class="font-semibold text-lg">vesply_mc</p>
+                        <div class="blue-stars text-2xl">★★★★☆</div>
+                    </div>
+                    <p class="italic">"Had a small delay with receiving my banner but I still appreciate what was made for me."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && (e.key === 'c' || e.key === 'C' || e.key === 'v' || e.key === 'V' || e.key === 'u' || e.key === 'U')) {
+                e.preventDefault();
+                return false;
+            }
+        });
+    </script>
+
+</body>
+</html>
